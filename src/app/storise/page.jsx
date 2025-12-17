@@ -1,9 +1,8 @@
 import StoryCart from '@/Components/StoryCart';
-import Title from '@/Components/Title';
 import React from 'react';
 
-const Stores = () => {
-const devStories = [
+const page = () => {
+        const devStories = [
   {
     "id": 1,
     "name": "Ariful Islam",
@@ -205,18 +204,13 @@ const devStories = [
     "image": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg"
   }
 ];
-
     return (
-        <div>
-            <Title>welcome to stores of developer</Title>
-           <div className='grid md:grid-cols-2 lg:grid-cols-3 mt-10'>
-             {
-
-                devStories.map(story =><StoryCart key={story.id} story={story}></StoryCart>)
+        <div className='grid md:grid-cols-3 lg:grid-cols-3'>
+            {
+                devStories.map((story)=><StoryCart key={story.id} story={story}></StoryCart>)
             }
-           </div>
         </div>
     );
 };
 
-export default Stores;
+export default page;

@@ -1,12 +1,12 @@
 import Title from '@/Components/Title';
 import React from 'react';
 
-const Login = () => {
+const AddStory = () => {
     return (
         <div>
-            <Title><h3>welcome to Login page</h3></Title>
+            <Title>Add your Story</Title>
         </div>
     );
 };
 
-export default Login;
+export default AddStory;

@@ -47,7 +47,7 @@ const StoryCart = ({ story }) => {
                 {/* Details Button */}
                 <div className="mt-auto">
                     <Link 
-                    href={`/stories/${story.id}`}
+                    href={`/storise/${story.id}`}
                         className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200 flex justify-center items-center gap-2"
                         
                     >
